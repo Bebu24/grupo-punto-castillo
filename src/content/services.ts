@@ -1,7 +1,6 @@
 import type { StaticImageData } from "next/image";
 import { slugify } from "@/lib/slugify";
 
-import radiosMastil from "@/assets/fotos/radios-mastil.webp";
 import radioAzotea from "@/assets/fotos/radio-azotea.webp";
 import radioTorre from "@/assets/fotos/radio-torre.webp";
 import antenaPanel from "@/assets/fotos/antena-panel.webp";
@@ -63,12 +62,11 @@ export type Service = {
 
 const data: Omit<Service, "slug">[] = [
   {
-    name: "Sitios celulares",
-    intro:
-      "Experiencia en planta externa. Instalación y puesta en operación de sitios celulares para tecnología One RAN y One Giga (GSM, WCDMA, LTE y SAO).",
+    name: "Sitio Celular",
+    intro: "Experiencia en planta externa para tecnologías GSM, WCDMA, LTE y SAO.",
     groups: [
       {
-        title: "Planta externa",
+        title: "Planta Externa",
         items: [
           "Montaje de radiobases Ericsson: One RAN, One Giga y otras",
           "Instalación de microondas (MW)",
@@ -77,30 +75,27 @@ const data: Omit<Service, "slug">[] = [
         ],
       },
       {
-        title: "Instalación y puesta en operación",
+        title: "Instalación y Puesta en Operación",
         items: [
           "Puesta en operación de radiobases One RAN y One Giga",
           "Modernización de redes celulares",
           "Adecuación de sitios",
           "Canalización y cableado eléctrico y óptico",
-          "Grupos de trabajo disponibles para toda la República",
           "Generación de reportes y protocolos de entrega",
           "Consultoría especializada",
-          "Personal certificado con DC-3 para trabajo en alturas",
           "Especialistas en equipo de los fabricantes líderes en el mercado",
         ],
       },
     ],
     photos: [
-      { src: radiosMastil, alt: "Radios instalados en mástil al atardecer" },
       { src: radioAzotea, alt: "Unidad de radio con cableado instalada en azotea" },
       { src: radioTorre, alt: "Unidad de radio instalada en torre" },
       { src: antenaPanel, alt: "Antena de panel y equipo montados en mástil" },
-      { src: almacen, alt: "Almacén con equipo desmontado en racks", position: "50% 65%" },
+      { src: almacen, alt: "Almacén con equipo desmontado en racks" },
     ],
   },
   {
-    name: "Trabajos en torre",
+    name: "Trabajo en Torre",
     groups: [
       {
         items: [
@@ -112,26 +107,20 @@ const data: Omit<Service, "slug">[] = [
       },
     ],
     photos: [
-      { src: cambioRru, alt: "Técnicos cambiando unidades de radio en torre sobre azotea", position: "50% 35%" },
-      { src: cleanUp, alt: "Técnico en torre roja y blanca con equipo de seguridad", position: "50% 40%" },
+      { src: cambioRru, alt: "Técnicos cambiando unidades de radio en torre sobre azotea" },
+      { src: cleanUp, alt: "Técnico en torre roja y blanca con equipo de seguridad" },
       { src: gabinete, alt: "Gabinete de equipo abierto en sitio" },
     ],
   },
   {
-    name: "Mantenimiento de torre y sistema de tierras",
+    name: "Mantenimiento de Torre y Sistema de Tierras",
     groups: [
       {
-        title: "Mantenimiento de torre",
-        items: [
-          "Pintura general",
-          "Cambio de tornillería",
-          "Torque de tornillería",
-          "Refuerzo estructural",
-          "Inventarios de antenas",
-        ],
+        title: "Mantenimiento de Torre",
+        items: ["Pintura general", "Cambio de tornillería", "Torque de tornillería", "Refuerzo estructural", "Inventarios de antenas"],
       },
       {
-        title: "Reparación y adecuación de sistema de tierras",
+        title: "Reparación y Adecuación de Sistema de Tierras",
         items: [
           "Estudio de resistividad",
           "Revisión de soldaduras, estado general de electrodos y pararrayos, con reporte gráfico y fotográfico",
@@ -141,18 +130,18 @@ const data: Omit<Service, "slug">[] = [
       },
     ],
     photos: [
-      { src: monopolo, alt: "Técnico ascendiendo por un monopolo", position: "50% 40%" },
+      { src: monopolo, alt: "Técnico ascendiendo por un monopolo" },
       { src: baseTorre, alt: "Base de torre con tornillería de anclaje" },
       { src: barrasTierra, alt: "Barras de tierra con conexiones" },
       { src: escalerillaCables, alt: "Escalerilla con cableado en sitio" },
     ],
   },
   {
-    name: "Corriente directa",
-    intro: "Mantenimiento de sistemas de corriente directa.",
+    name: "Corriente Directa",
+    intro: "Mantenimiento de:",
     groups: [
       {
-        items: ["Cableado", "Sistema de tierras", "Bancos de baterías", "Inversores", "Rectificadores", "UPS"],
+        items: ["Cableado", "Bancos de baterías", "Inversores", "Rectificadores", "UPS"],
       },
     ],
     photos: [
@@ -166,15 +155,7 @@ const data: Omit<Service, "slug">[] = [
     ],
   },
   {
-    name: "Sistemas eléctricos y subestaciones",
-    intro: "Mantenimiento a sistemas eléctricos y subestaciones.",
-    stats: [
-      {
-        value: "+120",
-        label: "Subestaciones instaladas tipo poste, pedestal y azotea, de 15 kVA a 1000 kVA, en toda la República Mexicana",
-      },
-      { value: "+150", label: "Proyectos de ingeniería realizados" },
-    ],
+    name: "Sistemas Eléctricos y Subestaciones",
     groups: [
       {
         items: [
@@ -183,21 +164,20 @@ const data: Omit<Service, "slug">[] = [
           "Reubicación de equipos y máquinas con sus alimentadores",
           "Plantas de emergencia",
           "Sistemas de distribución aéreos y subterráneos en media y baja tensión",
-          "Sistemas de tierras",
         ],
       },
     ],
     photos: [
       { src: transformadorPoste, alt: "Transformador de 15 kVA montado en poste" },
-      { src: subestacionPoste, alt: "Técnico en poste con transformador", position: "50% 35%" },
-      { src: lineaAerea, alt: "Técnico trabajando en línea aérea", position: "50% 30%" },
-      { src: equipoEmbalado, alt: "Equipo eléctrico embalado bajo techumbre", position: "50% 55%" },
-      { src: camionGrua, alt: "Camión grúa en camino con árboles", position: "50% 70%" },
+      { src: subestacionPoste, alt: "Técnico en poste con transformador" },
+      { src: lineaAerea, alt: "Técnico trabajando en línea aérea" },
+      { src: equipoEmbalado, alt: "Equipo eléctrico embalado bajo techumbre" },
+      { src: camionGrua, alt: "Camión grúa en camino con árboles" },
       { src: subestacionPedestal, alt: "Subestación tipo pedestal" },
     ],
   },
   {
-    name: "Aire acondicionado",
+    name: "Aire Acondicionado",
     intro: "Ingeniería, suministro, instalación y mantenimiento de equipos de aire acondicionado.",
     groups: [
       {
@@ -214,7 +194,7 @@ const data: Omit<Service, "slug">[] = [
     ],
   },
   {
-    name: "Obra civil",
+    name: "Obra Civil",
     groups: [
       {
         items: [
@@ -230,24 +210,23 @@ const data: Omit<Service, "slug">[] = [
     ],
     photos: [
       { src: porton, alt: "Pintura de portón de acceso" },
-      { src: deshierbe, alt: "Trabajador deshierbando el terreno de un sitio", position: "50% 60%" },
+      { src: deshierbe, alt: "Trabajador deshierbando el terreno de un sitio" },
       { src: impermeabilizacion, alt: "Azotea impermeabilizada con cableado" },
       { src: azotea, alt: "Azotea de sitio con cableado" },
     ],
   },
   {
-    name: "Mantenimiento a sucursales",
+    name: "Mantenimiento a Sucursales",
     intro: "Mantenimientos preventivos y correctivos, hasta remodelaciones completas.",
     groups: [
       {
         items: [
           "Reparación de plafones dañados",
           "Cambio de pisos existentes: losetas, alfombras y otros",
-          "Pintura exterior e interior e impermeabilizaciones",
+          "Pintura exterior e interior",
           "Trabajos de plomería",
           "Carpintería en general",
           "Limpieza profunda a mobiliario",
-          "Trabajos de aire acondicionado y UPS",
           "Mantenimiento a instalaciones eléctricas, hidráulicas y sanitarias",
           "Cambio de luminarias",
           "Habilitado de puertas de acceso de vidrio",
@@ -258,8 +237,8 @@ const data: Omit<Service, "slug">[] = [
     ],
     photos: [
       { src: limpiezaPatio, alt: "Limpieza con agua a presión en patio" },
-      { src: plafones, alt: "Técnico reparando plafones", position: "50% 30%" },
-      { src: instalacionesPlafon, alt: "Técnico trabajando en instalaciones sobre plafón", position: "50% 40%" },
+      { src: plafones, alt: "Técnico reparando plafones" },
+      { src: instalacionesPlafon, alt: "Técnico trabajando en instalaciones sobre plafón" },
       { src: muroDivisorio, alt: "Estructura metálica para muro divisorio" },
     ],
   },

@@ -12,8 +12,8 @@ const R = 15;
 const BALLOONS: Balloon[] = [
   { slug: "obra-civil", x: 100, y: 372, tx: 192, ty: 436 },
   { slug: "mantenimiento-de-torre-y-sistema-de-tierras", x: 205, y: 262, tx: 292, ty: 330 },
-  { slug: "trabajos-en-torre", x: 452, y: 88, tx: 370, ty: 139 },
-  { slug: "sitios-celulares", x: 505, y: 318, tx: 478, ty: 446 },
+  { slug: "trabajo-en-torre", x: 452, y: 88, tx: 370, ty: 139 },
+  { slug: "sitio-celular", x: 505, y: 318, tx: 478, ty: 446 },
   { slug: "corriente-directa", x: 690, y: 300, tx: 673, ty: 447 },
   { slug: "aire-acondicionado", x: 840, y: 360, tx: 792, ty: 418 },
   { slug: "sistemas-electricos-y-subestaciones", x: 985, y: 400, tx: 905, ty: 446 },
@@ -127,22 +127,23 @@ export function SiteDiagram({ entries }: { entries: Entry[] }) {
       aria-labelledby="servicios-titulo"
       className="mx-auto max-w-[1760px] overflow-hidden rounded-[24px] bg-white shadow-panel ring-1 ring-black/[0.04] md:rounded-[28px]"
     >
-      <div className="grid-paper px-5 py-10 sm:px-8 md:py-14 lg:px-12 xl:px-14">
-        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <div className="grid-paper px-5 py-10 sm:px-8 md:py-12 lg:px-12 xl:px-14">
+        <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
           <h2 id="servicios-titulo" className="font-display text-5xl font-semibold leading-[0.95] tracking-[-0.02em] md:text-6xl">
             Servicios
           </h2>
-          <p className="max-w-[42ch] text-[15px] leading-relaxed text-ink-soft md:text-right">
-            Vista lateral de un sitio celular. Cada número lleva a su servicio.
+          <p className="max-w-[46ch] text-[15px] leading-relaxed text-ink-soft md:text-right">
+            Vista frontal de un sitio celular. Para más detalle, da click sobre el número.
             <span className="md:hidden"> Desliza para ver el dibujo completo.</span>
           </p>
         </div>
-        <div
-          className="-mx-5 mt-8 overflow-x-auto px-5 sm:-mx-8 sm:px-8 md:mx-0 md:mt-12 md:overflow-visible md:px-0"
-          data-lenis-prevent-horizontal
-        >
-          <div ref={drawingRef} className="drawing min-w-[720px] md:min-w-0">
-            <svg viewBox="0 0 1200 620" className="block h-auto w-full" aria-hidden="true">
+        <div className="mt-8 grid grid-cols-1 items-center gap-8 md:mt-10 xl:grid-cols-12 xl:gap-10">
+          <div
+            className="-mx-5 overflow-x-auto px-5 sm:-mx-8 sm:px-8 md:mx-0 md:overflow-visible md:px-0 xl:col-span-8"
+            data-lenis-prevent-horizontal
+          >
+            <div ref={drawingRef} className="drawing min-w-[720px] md:min-w-0">
+              <svg viewBox="0 0 1200 620" className="block h-auto w-full" aria-hidden="true">
               <defs>
                 {SOIL.map((band, i) => (
                   <pattern key={i} id={`gpc-soil-${i}`} width="9" height="9" patternUnits="userSpaceOnUse">
@@ -201,30 +202,31 @@ export function SiteDiagram({ entries }: { entries: Entry[] }) {
                 );
               })}
             </svg>
+            </div>
           </div>
+          <ul className="flex flex-wrap gap-2 xl:col-span-4 xl:flex-col xl:items-start xl:gap-2.5">
+            {entries.map((entry) => {
+              const on = active === entry.slug;
+              return (
+                <li key={entry.slug}>
+                  <a
+                    href={`#${entry.slug}`}
+                    className={`inline-flex items-center gap-2.5 whitespace-nowrap rounded-full py-1.5 pl-1.5 pr-4 text-[14px] font-medium transition-colors sm:text-[15px] ${
+                      on ? "bg-brand text-white" : "bg-paper text-ink hover:bg-concrete"
+                    }`}
+                    onMouseEnter={() => setActive(entry.slug)}
+                    onMouseLeave={() => setActive(null)}
+                    onFocus={() => setActive(entry.slug)}
+                    onBlur={() => setActive(null)}
+                  >
+                    <KeyBadge n={entry.n} size="sm" tone={on ? "inverse" : "solid"} />
+                    {entry.name}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
         </div>
-        <ul className="mt-8 flex flex-wrap gap-2 md:mt-12">
-          {entries.map((entry) => {
-            const on = active === entry.slug;
-            return (
-              <li key={entry.slug}>
-                <a
-                  href={`#${entry.slug}`}
-                  className={`inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-[15px] font-medium transition-colors ${
-                    on ? "bg-brand text-white" : "bg-paper text-ink hover:bg-concrete"
-                  }`}
-                  onMouseEnter={() => setActive(entry.slug)}
-                  onMouseLeave={() => setActive(null)}
-                  onFocus={() => setActive(entry.slug)}
-                  onBlur={() => setActive(null)}
-                >
-                  <KeyBadge n={entry.n} size="sm" tone={on ? "inverse" : "solid"} />
-                  {entry.name}
-                </a>
-              </li>
-            );
-          })}
-        </ul>
       </div>
     </section>
   );

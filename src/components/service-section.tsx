@@ -1,5 +1,5 @@
 import { KeyBadge } from "@/components/key-badge";
-import { PhotoBento } from "@/components/photo-bento";
+import { PhotoMasonry } from "@/components/photo-masonry";
 import type { Service } from "@/content/services";
 
 type ServiceSectionProps = {
@@ -55,7 +55,7 @@ export function ServiceSection({ service, n, reverse = false }: ServiceSectionPr
           })}
         </div>
         <div className={`lg:col-span-7 ${reverse ? "lg:order-1" : ""}`}>
-          <PhotoBento photos={service.photos} label={service.name} />
+          <PhotoMasonry photos={service.photos} label={service.name} />
         </div>
       </div>
     </section>

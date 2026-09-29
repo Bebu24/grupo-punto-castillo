@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useSyncExternalStore } from "react";
-import { site, mailto } from "@/content/site";
+import { site } from "@/content/site";
 
 function subscribe(onChange: () => void) {
   window.addEventListener("scroll", onChange, { passive: true });
@@ -49,12 +49,12 @@ export function SiteHeader() {
             Contacto
           </a>
           <a
-            href={mailto}
+            href="#contacto"
             className={`ml-2 hidden rounded-full px-5 py-2.5 font-semibold transition-colors md:inline-block ${
               solid ? "bg-brand text-white hover:bg-brand-deep" : "bg-white text-forest hover:bg-sage"
             }`}
           >
-            Escribir un correo
+            Solicitar Asesoría
           </a>
         </nav>
       </div>

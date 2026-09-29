@@ -1,5 +1,6 @@
 import { SiteHeader } from "@/components/site-header";
 import { Hero } from "@/components/hero";
+import { Marquee } from "@/components/marquee";
 import { SiteDiagram } from "@/components/site-diagram";
 import { ServiceSection } from "@/components/service-section";
 import { Contact } from "@/components/contact";
@@ -13,6 +14,7 @@ export default function Home() {
       <SiteHeader />
       <main id="contenido">
         <Hero />
+        <Marquee />
         <div className="space-y-3 px-3 py-3 md:space-y-5 md:px-5 md:py-5">
           <SiteDiagram entries={entries} />
           {services.map((service, i) => (
