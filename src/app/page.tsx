@@ -1,6 +1,7 @@
 import { SiteHeader } from "@/components/site-header";
 import { Hero } from "@/components/hero";
 import { Marquee } from "@/components/marquee";
+import { Presence } from "@/components/presence";
 import { SiteDiagram } from "@/components/site-diagram";
 import { ServiceSection } from "@/components/service-section";
 import { Contact } from "@/components/contact";
@@ -20,6 +21,7 @@ export default function Home() {
           {services.map((service, i) => (
             <ServiceSection key={service.slug} service={service} n={i + 1} reverse={i % 2 === 1} />
           ))}
+          <Presence />
         </div>
         <Contact />
       </main>

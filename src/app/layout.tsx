@@ -5,7 +5,7 @@ import { site } from "@/content/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: `${site.name} | Sitios celulares, sistemas eléctricos e infraestructura`,
+  title: `${site.name} | Aire acondicionado, plantas de fuerza y sistemas eléctricos en Tampico`,
   description: site.description,
 };
 

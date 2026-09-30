@@ -14,10 +14,10 @@ export function Hero() {
         <div className="md:col-span-7">
           <h1
             id="inicio-titulo"
-            className="rise font-display text-[2.75rem] font-semibold leading-[0.98] tracking-[-0.02em] sm:text-6xl lg:text-[4.75rem]"
+            className="rise font-display text-[2.4rem] font-semibold leading-[1] tracking-[-0.02em] sm:text-[3.25rem] lg:text-[4.25rem]"
             style={delay(0.05)}
           >
-            Instalación y Mantenimiento de Sitios Celulares, Sistemas Eléctricos e Infraestructura
+            Aire Acondicionado, Plantas de Fuerza y Sistemas Eléctricos para Sitios Celulares e Infraestructura
           </h1>
           <div className="rise mt-10 flex flex-wrap items-center gap-3" style={delay(0.2)}>
             <a

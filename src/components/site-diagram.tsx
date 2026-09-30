@@ -14,7 +14,7 @@ const BALLOONS: Balloon[] = [
   { slug: "mantenimiento-de-torre-y-sistema-de-tierras", x: 205, y: 262, tx: 292, ty: 330 },
   { slug: "trabajo-en-torre", x: 452, y: 88, tx: 370, ty: 139 },
   { slug: "sitio-celular", x: 505, y: 318, tx: 478, ty: 446 },
-  { slug: "corriente-directa", x: 690, y: 300, tx: 673, ty: 447 },
+  { slug: "plantas-de-fuerza", x: 690, y: 300, tx: 673, ty: 447 },
   { slug: "aire-acondicionado", x: 840, y: 360, tx: 792, ty: 418 },
   { slug: "sistemas-electricos-y-subestaciones", x: 985, y: 400, tx: 905, ty: 446 },
   { slug: "sistemas-electricos-y-subestaciones", x: 1030, y: 262, tx: 1121, ty: 252 },

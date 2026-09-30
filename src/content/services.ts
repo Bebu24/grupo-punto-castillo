@@ -58,9 +58,68 @@ export type Service = {
   stats?: { value: string; label: string }[];
   groups: ItemGroup[];
   photos: Photo[];
+  featured?: boolean;
 };
 
 const data: Omit<Service, "slug">[] = [
+  {
+    name: "Aire Acondicionado",
+    featured: true,
+    intro: "Ingeniería, suministro, instalación y mantenimiento de equipos de aire acondicionado.",
+    groups: [
+      {
+        items: ["Sistemas de paquete y divididos", "Sistemas tipo chiller", "Sistemas tipo precisión"],
+      },
+    ],
+    photos: [
+      { src: chillerValvulas, alt: "Tubería y válvulas de sistema tipo chiller" },
+      { src: airePrecision, alt: "Equipo de aire acondicionado de precisión" },
+      { src: difusorDuctos, alt: "Difusor y ductos de aire acondicionado" },
+      { src: equipoAzotea, alt: "Equipo de aire acondicionado con ducto en azotea" },
+      { src: chillerTuberia, alt: "Tubería de sistema tipo chiller" },
+      { src: condensadores, alt: "Condensadores de aire acondicionado" },
+    ],
+  },
+  {
+    name: "Plantas de Fuerza",
+    intro: "Mantenimiento de corriente directa:",
+    groups: [
+      {
+        items: ["Cableado", "Bancos de baterías", "Inversores", "Rectificadores", "UPS"],
+      },
+    ],
+    photos: [
+      { src: rectificadores, alt: "Técnicos trabajando en gabinete de rectificadores" },
+      { src: gabineteFuerza, alt: "Técnico trabajando en gabinete de fuerza" },
+      { src: tablero, alt: "Técnico junto a tablero eléctrico" },
+      { src: racksBaterias, alt: "Racks para bancos de baterías" },
+      { src: bancoBaterias, alt: "Banco de baterías conectado" },
+      { src: cableadoFuerza, alt: "Cableado de fuerza dentro de gabinete" },
+      { src: barrasCd, alt: "Barras y cableado de corriente directa" },
+    ],
+  },
+  {
+    name: "Sistemas Eléctricos y Subestaciones",
+    groups: [
+      {
+        items: [
+          "Instalaciones electromecánicas",
+          "Ampliaciones de áreas y aumentos de carga",
+          "Reubicación de equipos y máquinas con sus alimentadores",
+          "Plantas de emergencia",
+          "Sistemas de distribución aéreos y subterráneos en media y baja tensión",
+        ],
+      },
+    ],
+    photos: [
+      { src: transformadorPoste, alt: "Transformador de 15 kVA montado en poste" },
+      { src: subestacionPoste, alt: "Técnico en poste con transformador" },
+      { src: lineaAerea, alt: "Técnico trabajando en línea aérea" },
+      { src: equipoEmbalado, alt: "Equipo eléctrico embalado bajo techumbre" },
+      { src: camionGrua, alt: "Camión grúa en camino con árboles" },
+      { src: subestacionPedestal, alt: "Subestación tipo pedestal" },
+    ],
+  },
   {
     name: "Sitio Celular",
     intro: "Experiencia en planta externa para tecnologías GSM, WCDMA, LTE y SAO.",
@@ -134,63 +193,6 @@ const data: Omit<Service, "slug">[] = [
       { src: baseTorre, alt: "Base de torre con tornillería de anclaje" },
       { src: barrasTierra, alt: "Barras de tierra con conexiones" },
       { src: escalerillaCables, alt: "Escalerilla con cableado en sitio" },
-    ],
-  },
-  {
-    name: "Corriente Directa",
-    intro: "Mantenimiento de:",
-    groups: [
-      {
-        items: ["Cableado", "Bancos de baterías", "Inversores", "Rectificadores", "UPS"],
-      },
-    ],
-    photos: [
-      { src: rectificadores, alt: "Técnicos trabajando en gabinete de rectificadores" },
-      { src: gabineteFuerza, alt: "Técnico trabajando en gabinete de fuerza" },
-      { src: tablero, alt: "Técnico junto a tablero eléctrico" },
-      { src: racksBaterias, alt: "Racks para bancos de baterías" },
-      { src: bancoBaterias, alt: "Banco de baterías conectado" },
-      { src: cableadoFuerza, alt: "Cableado de fuerza dentro de gabinete" },
-      { src: barrasCd, alt: "Barras y cableado de corriente directa" },
-    ],
-  },
-  {
-    name: "Sistemas Eléctricos y Subestaciones",
-    groups: [
-      {
-        items: [
-          "Instalaciones electromecánicas",
-          "Ampliaciones de áreas y aumentos de carga",
-          "Reubicación de equipos y máquinas con sus alimentadores",
-          "Plantas de emergencia",
-          "Sistemas de distribución aéreos y subterráneos en media y baja tensión",
-        ],
-      },
-    ],
-    photos: [
-      { src: transformadorPoste, alt: "Transformador de 15 kVA montado en poste" },
-      { src: subestacionPoste, alt: "Técnico en poste con transformador" },
-      { src: lineaAerea, alt: "Técnico trabajando en línea aérea" },
-      { src: equipoEmbalado, alt: "Equipo eléctrico embalado bajo techumbre" },
-      { src: camionGrua, alt: "Camión grúa en camino con árboles" },
-      { src: subestacionPedestal, alt: "Subestación tipo pedestal" },
-    ],
-  },
-  {
-    name: "Aire Acondicionado",
-    intro: "Ingeniería, suministro, instalación y mantenimiento de equipos de aire acondicionado.",
-    groups: [
-      {
-        items: ["Sistemas de paquete y divididos", "Sistemas tipo chiller", "Sistemas tipo precisión"],
-      },
-    ],
-    photos: [
-      { src: chillerValvulas, alt: "Tubería y válvulas de sistema tipo chiller" },
-      { src: airePrecision, alt: "Equipo de aire acondicionado de precisión" },
-      { src: difusorDuctos, alt: "Difusor y ductos de aire acondicionado" },
-      { src: equipoAzotea, alt: "Equipo de aire acondicionado con ducto en azotea" },
-      { src: chillerTuberia, alt: "Tubería de sistema tipo chiller" },
-      { src: condensadores, alt: "Condensadores de aire acondicionado" },
     ],
   },
   {

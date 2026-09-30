@@ -312,3 +312,43 @@ html.lenis body {
     animation: none;
   }
 }
+
+.map-north circle {
+  fill: var(--brand);
+  fill-opacity: 0.5;
+}
+
+.map-south circle {
+  fill: var(--dots);
+  fill-opacity: 0.35;
+}
+
+.map-outline {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.map-city {
+  fill: var(--brand);
+  stroke: #fff;
+  stroke-width: 3;
+}
+
+.map-ring {
+  fill: none;
+  stroke: var(--brand);
+  stroke-width: 2;
+}
+
+.map-label {
+  fill: var(--ink);
+  font-family: var(--font-barlow-sc), var(--font-barlow), sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.map-label-main {
+  font-size: 34px;
+}

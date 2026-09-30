@@ -15,10 +15,7 @@ export function SiteFooter() {
               Contacto
             </a>
           </nav>
-          <div className="text-[14px] leading-relaxed md:text-right">
-            <p>{site.legalName}</p>
-            <p>R.F.C. {site.rfc}</p>
-          </div>
+          <p className="text-[14px] leading-relaxed md:text-right">{site.legalName}</p>
         </div>
       </div>
     </footer>
