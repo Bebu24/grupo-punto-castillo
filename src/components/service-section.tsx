@@ -23,7 +23,7 @@ export function ServiceSection({ service, n, reverse = false }: ServiceSectionPr
         <div className={`lg:col-span-5 ${reverse ? "lg:order-2" : ""}`}>
           <div className="flex items-center gap-4">
             <KeyBadge n={n} size="lg" tone={dark ? "inverse" : "solid"} />
-            <h2 id={titleId} className="font-display text-[2.125rem] font-semibold leading-none tracking-[-0.02em] md:text-5xl">
+            <h2 id={titleId} className="font-display text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.02em] md:text-[2.25rem]">
               {service.name}
             </h2>
           </div>

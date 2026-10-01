@@ -129,7 +129,7 @@ export function SiteDiagram({ entries }: { entries: Entry[] }) {
     >
       <div className="grid-paper px-5 py-10 sm:px-8 md:py-12 lg:px-12 xl:px-14">
         <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
-          <h2 id="servicios-titulo" className="font-display text-5xl font-semibold leading-[0.95] tracking-[-0.02em] md:text-6xl">
+          <h2 id="servicios-titulo" className="font-display text-4xl font-semibold leading-none tracking-[-0.02em] md:text-5xl">
             Servicios
           </h2>
           <p className="max-w-[46ch] text-[15px] leading-relaxed text-ink-soft md:text-right">

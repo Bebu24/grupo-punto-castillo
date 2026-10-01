@@ -5,7 +5,7 @@ const LABELS: Record<string, { dx: number; dy: number; anchor: "start" | "end" }
   Tampico: { dx: 26, dy: 10, anchor: "start" },
   Monterrey: { dx: -20, dy: 10, anchor: "end" },
   "Ciudad de México": { dx: -20, dy: 10, anchor: "end" },
-  Cancún: { dx: -18, dy: -18, anchor: "end" },
+  Cancún: { dx: 14, dy: 48, anchor: "end" },
 };
 
 const panel = "rounded-[24px] bg-white p-5 shadow-panel ring-1 ring-black/[0.04] sm:p-8 md:rounded-[28px] lg:p-12";
@@ -17,7 +17,7 @@ export function Presence() {
       <section id="presencia" aria-labelledby="presencia-titulo" className={`${panel} xl:col-span-8`}>
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
-            <h2 id="presencia-titulo" className="font-display text-[2.125rem] font-semibold leading-none tracking-[-0.02em] md:text-5xl">
+            <h2 id="presencia-titulo" className="font-display text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.02em] md:text-[2.25rem]">
               Presencia
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-ink-soft">
@@ -65,7 +65,7 @@ export function Presence() {
         </div>
       </section>
       <section id="clientes" aria-labelledby="clientes-titulo" className={`${panel} flex flex-col xl:col-span-4`}>
-        <h2 id="clientes-titulo" className="font-display text-[2.125rem] font-semibold leading-none tracking-[-0.02em] md:text-5xl">
+        <h2 id="clientes-titulo" className="font-display text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.02em] md:text-[2.25rem]">
           Clientes
         </h2>
         <div className="mt-8 flex flex-1 items-center">

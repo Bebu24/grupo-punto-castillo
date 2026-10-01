@@ -1,64 +1,58 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
-import torreAscenso from "@/assets/fotos/torre-ascenso.webp";
-import radiosMastil from "@/assets/fotos/radios-mastil.webp";
-import { HalftoneRing } from "@/components/halftone-ring";
+import heroFondo from "@/assets/hero-fondo.webp";
 
 const delay = (seconds: number) => ({ "--delay": `${seconds}s` }) as CSSProperties;
 
 export function Hero() {
   return (
-    <section id="inicio" aria-labelledby="inicio-titulo" className="on-dark relative isolate overflow-hidden bg-forest text-white">
-      <HalftoneRing className="pointer-events-none absolute -right-[26rem] top-1/2 -z-10 w-[64rem] max-w-none -translate-y-1/2 text-sage/15 md:-right-44" />
-      <div className="mx-auto grid max-w-[1760px] grid-cols-1 items-center gap-12 px-5 pb-16 pt-32 md:min-h-[86svh] md:grid-cols-12 md:gap-10 md:px-10 md:pb-20 md:pt-40 lg:px-14">
-        <div className="md:col-span-7">
-          <h1
-            id="inicio-titulo"
-            className="rise font-display text-[2.4rem] font-semibold leading-[1] tracking-[-0.02em] sm:text-[3.25rem] lg:text-[4.25rem]"
-            style={delay(0.05)}
+    <section id="inicio" aria-labelledby="inicio-titulo" className="relative isolate overflow-hidden bg-paper">
+      <Image
+        src={heroFondo}
+        alt=""
+        fill
+        sizes="100vw"
+        loading="eager"
+        fetchPriority="high"
+        className="-z-20 object-cover object-[50%_35%]"
+      />
+      <div aria-hidden="true" className="hero-veil absolute inset-0 -z-10" />
+      <div className="mx-auto flex min-h-[86svh] max-w-[1120px] flex-col items-center justify-center px-5 pb-28 pt-32 text-center md:px-10 md:pt-36">
+        <p
+          className="rise flex items-center gap-4 text-[12px] font-semibold uppercase tracking-[0.32em] text-ink/80 sm:text-[14px]"
+          style={delay(0)}
+        >
+          <span aria-hidden="true" className="h-px w-8 bg-ink/40 sm:w-12" />
+          Conectamos Posibilidades
+          <span aria-hidden="true" className="h-px w-8 bg-ink/40 sm:w-12" />
+        </p>
+        <h1
+          id="inicio-titulo"
+          className="rise mt-6 font-display text-[1.6rem] font-semibold leading-[1.18] tracking-[-0.01em] text-ink sm:text-[2.3rem] lg:text-[2.9rem]"
+          style={delay(0.1)}
+        >
+          Aire Acondicionado, Plantas de Fuerza y Sistemas Eléctricos para Sitios Celulares e Infraestructura
+        </h1>
+        <div className="rise mt-10 flex flex-wrap justify-center gap-3" style={delay(0.22)}>
+          <a
+            href="#contacto"
+            className="rounded-full bg-brand px-6 py-3.5 text-[17px] font-semibold text-white shadow-float transition-colors hover:bg-brand-deep"
           >
-            Aire Acondicionado, Plantas de Fuerza y Sistemas Eléctricos para Sitios Celulares e Infraestructura
-          </h1>
-          <div className="rise mt-10 flex flex-wrap items-center gap-3" style={delay(0.2)}>
-            <a
-              href="#contacto"
-              className="rounded-full bg-sage px-6 py-3.5 text-[17px] font-semibold text-forest transition-colors hover:bg-white"
-            >
-              Solicitar Asesoría
-            </a>
-            <a
-              href="#servicios"
-              className="rounded-full px-6 py-3.5 text-[17px] font-semibold text-white ring-1 ring-inset ring-white/30 transition-colors hover:bg-white/10"
-            >
-              Ver Servicios
-            </a>
-          </div>
+            Solicitar Asesoría
+          </a>
+          <a
+            href="#servicios"
+            className="rounded-full bg-white/80 px-6 py-3.5 text-[17px] font-semibold text-ink ring-1 ring-inset ring-ink/15 backdrop-blur transition-colors hover:bg-white"
+          >
+            Ver Servicios
+          </a>
         </div>
-        <div className="relative md:col-span-5">
-          <div
-            className="unveil relative aspect-[4/3] overflow-hidden rounded-[28px] shadow-2xl shadow-black/40 md:aspect-[4/5]"
-            style={delay(0.1)}
-          >
-            <Image
-              src={torreAscenso}
-              alt="Técnico ascendiendo por una torre de telecomunicaciones roja y blanca"
-              fill
-              sizes="(min-width: 768px) 40vw, 100vw"
-              loading="eager"
-              fetchPriority="high"
-              className="object-cover object-[58%_50%]"
-            />
-            <p className="absolute left-4 top-4 max-w-[calc(100%-2rem)] rounded-2xl bg-black/40 px-4 py-2 text-[14px] font-medium leading-snug text-white backdrop-blur-md sm:rounded-full">
-              Personal certificado con DC-3 para trabajo en alturas
-            </p>
-          </div>
-          <div
-            className="unveil absolute -bottom-10 -left-14 hidden aspect-square w-[42%] overflow-hidden rounded-[22px] shadow-2xl shadow-black/40 ring-[6px] ring-forest lg:block"
-            style={delay(0.35)}
-          >
-            <Image src={radiosMastil} alt="Radios instalados en mástil al atardecer" fill sizes="18vw" className="object-cover" />
-          </div>
-        </div>
+        <p
+          className="rise mt-8 rounded-2xl bg-white/70 sm:rounded-full px-4 py-2 text-[14px] font-medium text-ink ring-1 ring-ink/10 backdrop-blur"
+          style={delay(0.32)}
+        >
+          Personal certificado con DC-3 para trabajo en alturas
+        </p>
       </div>
     </section>
   );

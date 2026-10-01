@@ -1,4 +1,4 @@
-import { Barlow, Barlow_Semi_Condensed } from "next/font/google";
+import { Barlow, Unbounded } from "next/font/google";
 
 export const barlow = Barlow({
   subsets: ["latin"],
@@ -7,9 +7,9 @@ export const barlow = Barlow({
   display: "swap",
 });
 
-export const barlowSemiCondensed = Barlow_Semi_Condensed({
+export const unbounded = Unbounded({
   subsets: ["latin"],
-  weight: ["500", "600"],
-  variable: "--font-barlow-sc",
+  weight: ["500", "600", "700"],
+  variable: "--font-unbounded",
   display: "swap",
 });

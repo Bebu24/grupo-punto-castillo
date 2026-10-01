@@ -1,5 +1,5 @@
 import { ContactForm } from "@/components/contact-form";
-import { HalftoneRing } from "@/components/halftone-ring";
+import { SignalArcs } from "@/components/signal-arcs";
 import { site, mailto } from "@/content/site";
 
 const formStyles = {
@@ -18,10 +18,10 @@ export function Contact() {
       aria-labelledby="contacto-titulo"
       className="on-dark relative isolate overflow-hidden rounded-t-[28px] bg-forest text-white md:rounded-t-[36px]"
     >
-      <HalftoneRing className="pointer-events-none absolute -right-[30rem] -top-48 -z-10 w-[58rem] max-w-none text-sage/15 md:-right-56" />
+      <SignalArcs className="pointer-events-none absolute -right-24 -top-24 -z-10 w-[34rem] max-w-none rotate-180 text-sage/10 md:-right-10 md:-top-10" />
       <div className="mx-auto grid max-w-[1760px] grid-cols-1 gap-12 px-5 pb-20 pt-20 md:px-10 md:pb-28 md:pt-28 lg:grid-cols-12 lg:gap-16 lg:px-14">
         <div className="lg:col-span-5">
-          <h2 id="contacto-titulo" className="font-display text-6xl font-semibold leading-[0.95] tracking-[-0.02em] md:text-8xl">
+          <h2 id="contacto-titulo" className="font-display text-5xl font-semibold leading-none tracking-[-0.02em] md:text-7xl">
             Contacto
           </h2>
           <p className="mt-6 max-w-[40ch] text-lg leading-relaxed text-white/70 md:text-xl">

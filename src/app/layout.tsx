@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { barlow, barlowSemiCondensed } from "@/lib/fonts";
+import { barlow, unbounded } from "@/lib/fonts";
 import { SmoothScroll } from "@/components/smooth-scroll";
 import { site } from "@/content/site";
 import "./globals.css";
@@ -10,12 +10,12 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1b2807",
+  themeColor: "#ffffff",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es-MX" className={`${barlow.variable} ${barlowSemiCondensed.variable} antialiased`}>
+    <html lang="es-MX" className={`${barlow.variable} ${unbounded.variable} antialiased`}>
       <body className="bg-paper font-sans text-ink">
         <a
           href="#contenido"

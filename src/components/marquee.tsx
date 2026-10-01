@@ -19,7 +19,7 @@ function Group({ hidden = false }: { hidden?: boolean }) {
     <ul aria-hidden={hidden || undefined} className="flex shrink-0 items-center">
       {ITEMS.map((item) => (
         <li key={item.text} className="flex shrink-0 items-center gap-10 pr-10 md:gap-14 md:pr-14">
-          <span className="whitespace-nowrap font-display text-xl font-semibold tracking-[-0.01em] md:text-2xl">
+          <span className="whitespace-nowrap font-display text-lg font-semibold tracking-[-0.01em] md:text-xl">
             {item.count && (
               <>
                 <CountUp value={item.count.value} prefix={item.count.prefix} />{" "}

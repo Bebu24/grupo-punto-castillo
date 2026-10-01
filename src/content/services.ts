@@ -1,6 +1,8 @@
 import type { StaticImageData } from "next/image";
 import { slugify } from "@/lib/slugify";
 
+import radiosMastil from "@/assets/fotos/radios-mastil.webp";
+import torreAscenso from "@/assets/fotos/torre-ascenso.webp";
 import radioAzotea from "@/assets/fotos/radio-azotea.webp";
 import radioTorre from "@/assets/fotos/radio-torre.webp";
 import antenaPanel from "@/assets/fotos/antena-panel.webp";
@@ -147,6 +149,7 @@ const data: Omit<Service, "slug">[] = [
       },
     ],
     photos: [
+      { src: radiosMastil, alt: "Radios instalados en mástil al atardecer" },
       { src: radioAzotea, alt: "Unidad de radio con cableado instalada en azotea" },
       { src: radioTorre, alt: "Unidad de radio instalada en torre" },
       { src: antenaPanel, alt: "Antena de panel y equipo montados en mástil" },
@@ -166,6 +169,7 @@ const data: Omit<Service, "slug">[] = [
       },
     ],
     photos: [
+      { src: torreAscenso, alt: "Técnico ascendiendo por una torre de telecomunicaciones roja y blanca" },
       { src: cambioRru, alt: "Técnicos cambiando unidades de radio en torre sobre azotea" },
       { src: cleanUp, alt: "Técnico en torre roja y blanca con equipo de seguridad" },
       { src: gabinete, alt: "Gabinete de equipo abierto en sitio" },
