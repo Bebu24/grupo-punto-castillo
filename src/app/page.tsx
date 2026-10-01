@@ -6,6 +6,8 @@ import { SiteDiagram } from "@/components/site-diagram";
 import { ServiceSection } from "@/components/service-section";
 import { Contact } from "@/components/contact";
 import { SiteFooter } from "@/components/site-footer";
+import { LeadDrawer } from "@/components/lead-drawer";
+import { leadStyles } from "@/components/lead-theme";
 import { services } from "@/content/services";
 
 export default function Home() {
@@ -26,6 +28,7 @@ export default function Home() {
         <Contact />
       </main>
       <SiteFooter />
+      <LeadDrawer styles={leadStyles} />
     </>
   );
 }

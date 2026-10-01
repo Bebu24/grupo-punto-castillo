@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
 import heroFondo from "@/assets/hero-fondo.webp";
+import { LeadButton } from "@/components/lead-button";
 
 const delay = (seconds: number) => ({ "--delay": `${seconds}s` }) as CSSProperties;
 
@@ -34,12 +35,7 @@ export function Hero() {
           Aire Acondicionado, Plantas de Fuerza y Sistemas Eléctricos para Sitios Celulares e Infraestructura
         </h1>
         <div className="rise mt-10 flex flex-wrap justify-center gap-3" style={delay(0.22)}>
-          <a
-            href="#contacto"
-            className="rounded-full bg-brand px-6 py-3.5 text-[17px] font-semibold text-white shadow-float transition-colors hover:bg-brand-deep"
-          >
-            Solicitar Asesoría
-          </a>
+          <LeadButton className="rounded-full bg-brand px-6 py-3.5 text-[17px] font-semibold text-white shadow-float transition-colors hover:bg-brand-deep">Solicitar Asesoría</LeadButton>
           <a
             href="#servicios"
             className="rounded-full bg-white/80 px-6 py-3.5 text-[17px] font-semibold text-ink ring-1 ring-inset ring-ink/15 backdrop-blur transition-colors hover:bg-white"
