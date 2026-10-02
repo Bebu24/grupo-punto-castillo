@@ -143,6 +143,7 @@ const data: Omit<Service, "slug">[] = [
           "Adecuación de sitios",
           "Canalización y cableado eléctrico y óptico",
           "Generación de reportes y protocolos de entrega",
+          "Personal certificado con DC-3 para trabajo en alturas",
           "Consultoría especializada",
           "Especialistas en equipo de los fabricantes líderes en el mercado",
         ],
