@@ -9,6 +9,7 @@
   --brand: #0a7f6f;
   --brand-deep: #075c51;
   --forest: #0b1d2c;
+  --teal: #0c6b64;
   --sage: #5ee6c3;
   --dots: #5f6b75;
 }
@@ -22,6 +23,7 @@
   --color-brand: var(--brand);
   --color-brand-deep: var(--brand-deep);
   --color-forest: var(--forest);
+  --color-teal: var(--teal);
   --color-sage: var(--sage);
   --font-sans: var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-unbounded), var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
@@ -31,7 +33,13 @@
 
 @layer base {
   html {
-    scroll-padding-top: 116px;
+    scroll-padding-top: 92px;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      scroll-padding-top: 116px;
+    }
   }
 
   body {
@@ -315,9 +323,7 @@ html.lenis body {
 
 
 .hero-veil {
-  background:
-    radial-gradient(ellipse 52% 46% at 50% 46%, rgb(255 255 255 / 0.78), rgb(255 255 255 / 0) 72%),
-    linear-gradient(to bottom, rgb(243 246 247 / 0) 72%, var(--paper) 100%);
+  background: radial-gradient(ellipse 42% 34% at 50% 40%, rgb(255 255 255 / 0.5), rgb(255 255 255 / 0) 70%);
 }
 
 .lead-drawer {

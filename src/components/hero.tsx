@@ -18,7 +18,7 @@ export function Hero() {
         sizes="100vw"
         loading="eager"
         fetchPriority="high"
-        className="-z-20 object-cover object-[50%_35%]"
+        className="-z-20 object-cover object-bottom"
       />
       <div aria-hidden="true" className="hero-veil absolute inset-0 -z-10" />
       <div className="mx-auto flex min-h-[100svh] max-w-[1200px] flex-col items-center justify-center px-5 pb-24 pt-16 text-center md:px-10">
@@ -36,9 +36,6 @@ export function Hero() {
         <nav id="inicio-nav" aria-label="Inicio" className="rise mt-12 flex flex-wrap items-center justify-center gap-3" style={delay(0.2)}>
           <a href="#servicios" className={secondary}>
             Servicios
-          </a>
-          <a href="#contacto" className={secondary}>
-            Contacto
           </a>
           <LeadButton className="rounded-full bg-brand px-6 py-3.5 text-[17px] font-semibold text-white shadow-float transition-colors hover:bg-brand-deep">
             Solicitar Asesoría

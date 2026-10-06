@@ -57,16 +57,13 @@ export type Service = {
   slug: string;
   name: string;
   intro?: string;
-  stats?: { value: string; label: string }[];
   groups: ItemGroup[];
   photos: Photo[];
-  featured?: boolean;
 };
 
 const data: Omit<Service, "slug">[] = [
   {
     name: "Aire Acondicionado",
-    featured: true,
     intro: "Ingeniería, suministro, instalación y mantenimiento de equipos de aire acondicionado.",
     groups: [
       {

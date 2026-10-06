@@ -4,29 +4,22 @@ import { site } from "@/content/site";
 
 export function SiteFooter() {
   return (
-    <footer className="on-dark bg-forest text-white/70">
-      <div className="mx-auto max-w-[1760px] px-5 md:px-10 lg:px-14">
-        <div className="flex flex-col gap-8 border-t border-white/10 py-10 md:flex-row md:items-center md:justify-between">
-          <div className="flex flex-col gap-4">
-            <Image src="/logo/logo-horizontal-blanco.svg" alt={site.name} width={775} height={130} className="h-10 w-auto self-start" />
-            <p className="max-w-[46ch] text-[14px] leading-relaxed">
-              Base principal en Tampico, Tamaulipas. Presencia en Ciudad de México, Monterrey y Cancún, con operación principalmente en
-              el norte del país.
-            </p>
-          </div>
-          <nav aria-label="Pie de página" className="flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium text-white">
-            <a href="#servicios" className="transition-colors hover:text-sage">
-              Servicios
-            </a>
-            <a href="#contacto" className="transition-colors hover:text-sage">
-              Contacto
-            </a>
-            <Link href="/aviso-de-privacidad" className="transition-colors hover:text-sage">
-              Aviso de Privacidad
-            </Link>
-          </nav>
-          <p className="text-[14px] leading-relaxed md:text-right">{site.legalName}</p>
+    <footer className="on-dark rounded-t-[28px] bg-forest text-white/70 md:rounded-t-[36px]">
+      <div className="mx-auto grid max-w-[1760px] grid-cols-1 items-center justify-items-center gap-8 px-5 py-12 text-center md:grid-cols-3 md:justify-items-stretch md:px-10 md:py-14 md:text-left lg:px-14">
+        <div className="flex flex-col items-center gap-4 md:items-start">
+          <Image src="/logo/logo-horizontal-blanco.svg" alt={site.name} width={775} height={130} className="h-10 w-auto" />
+          <p className="max-w-[46ch] text-[14px] leading-relaxed">
+            Base principal en Tampico, Tamaulipas. Presencia en Ciudad de México, Monterrey y Cancún, con operación principalmente en el
+            norte del país.
+          </p>
         </div>
+        <Link
+          href="/aviso-de-privacidad"
+          className="text-[15px] font-medium text-white transition-colors hover:text-sage md:justify-self-center"
+        >
+          Aviso de Privacidad
+        </Link>
+        <p className="text-[14px] leading-relaxed md:text-right">{site.legalName}</p>
       </div>
     </footer>
   );

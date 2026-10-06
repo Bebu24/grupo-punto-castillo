@@ -8,3 +8,5 @@ export const site = {
     "Aire acondicionado, plantas de fuerza y sistemas eléctricos para sitios celulares e infraestructura. Base en Tampico, Tamaulipas.",
 } as const;
 
+export const coverage = ["Tampico, Tamaulipas", "CDMX", "Monterrey", "Cancún"];
+
