@@ -15,7 +15,8 @@ export function SiteHeader() {
   useEffect(() => {
     const heroNav = document.getElementById("inicio-nav");
     if (!heroNav) return;
-    const observer = new IntersectionObserver(([entry]) => {
+    const observer = new IntersectionObserver((entries) => {
+      const entry = entries[entries.length - 1];
       setVisible(!entry.isIntersecting);
       if (entry.isIntersecting) setOpen(false);
     });

@@ -18,7 +18,7 @@ export function Hero() {
         sizes="100vw"
         loading="eager"
         fetchPriority="high"
-        className="-z-20 object-cover object-bottom"
+        className="-z-20 object-cover object-[50%_35%]"
       />
       <div aria-hidden="true" className="hero-veil absolute inset-0 -z-10" />
       <div className="mx-auto flex min-h-[100svh] max-w-[1200px] flex-col items-center justify-center px-5 pb-24 pt-16 text-center md:px-10">

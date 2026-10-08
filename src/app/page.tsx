@@ -19,11 +19,11 @@ export default function Home() {
         <Hero />
         <Marquee />
         <div className="space-y-3 px-3 py-3 md:space-y-5 md:px-5 md:py-5">
-          <Clients />
           <SiteDiagram entries={entries} />
           {services.map((service, i) => (
             <ServiceSection key={service.slug} service={service} n={i + 1} tone={i % 2 === 0 ? "navy" : "teal"} reverse={i % 2 === 1} />
           ))}
+          <Clients />
         </div>
       </main>
       <SiteFooter />
