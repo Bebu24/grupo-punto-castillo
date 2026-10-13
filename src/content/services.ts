@@ -50,6 +50,8 @@ export type Photo = {
 
 export type ItemGroup = {
   title?: string;
+  /** Title without the outlined box. */
+  plainTitle?: boolean;
   items: string[];
 };
 
@@ -67,6 +69,7 @@ const data: Omit<Service, "slug">[] = [
     groups: [
       {
         title: "Ingeniería, Suministro, Instalación y Mantenimiento de Equipos de Aire Acondicionado",
+        plainTitle: true,
         items: ["Sistemas de paquete y divididos", "Sistemas tipo chiller", "Sistemas tipo precisión"],
       },
     ],
