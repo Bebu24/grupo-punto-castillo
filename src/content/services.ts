@@ -64,9 +64,9 @@ export type Service = {
 const data: Omit<Service, "slug">[] = [
   {
     name: "Aire Acondicionado",
-    intro: "Ingeniería, suministro, instalación y mantenimiento de equipos de aire acondicionado.",
     groups: [
       {
+        title: "Ingeniería, Suministro, Instalación y Mantenimiento de Equipos de Aire Acondicionado",
         items: ["Sistemas de paquete y divididos", "Sistemas tipo chiller", "Sistemas tipo precisión"],
       },
     ],
@@ -81,9 +81,9 @@ const data: Omit<Service, "slug">[] = [
   },
   {
     name: "Plantas de Fuerza",
-    intro: "Mantenimiento de corriente directa:",
     groups: [
       {
+        title: "Mantenimiento de Corriente Directa",
         items: ["Cableado", "Bancos de baterías", "Inversores", "Rectificadores", "UPS"],
       },
     ],
@@ -221,9 +221,9 @@ const data: Omit<Service, "slug">[] = [
   },
   {
     name: "Mantenimiento a Sucursales",
-    intro: "Mantenimientos preventivos y correctivos, hasta remodelaciones completas.",
     groups: [
       {
+        title: "Mantenimientos Preventivos y Correctivos, hasta Remodelaciones Completas",
         items: [
           "Reparación de plafones dañados",
           "Cambio de pisos existentes: losetas, alfombras y otros",

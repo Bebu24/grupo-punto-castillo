@@ -133,8 +133,11 @@ export function SiteDiagram({ entries }: { entries: Entry[] }) {
             Servicios
           </h2>
           <p className="max-w-[46ch] text-[15px] leading-relaxed text-ink-soft md:text-right">
-            Vista frontal de un sitio celular. Para más detalle, da click sobre el número.
-            <span className="md:hidden"> Desliza para ver el dibujo completo.</span>
+            <span className="block">Vista frontal de un sitio celular.</span>
+            <span className="block">
+              Para más detalle, da click sobre el número.
+              <span className="md:hidden"> Desliza para ver el dibujo completo.</span>
+            </span>
           </p>
         </div>
         <div className="mt-8 grid grid-cols-1 items-center gap-8 md:mt-10 xl:grid-cols-12 xl:gap-10">

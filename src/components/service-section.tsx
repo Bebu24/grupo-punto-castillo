@@ -47,7 +47,7 @@ export function ServiceSection({ service, n, tone, reverse = false }: ServiceSec
             return (
               <div key={group.title ?? i} className={i > 0 || service.intro ? "mt-8" : ""}>
                 {group.title && (
-                  <h3 className="inline-flex rounded-full bg-white/12 px-3 py-1 text-[14px] font-semibold text-white">{group.title}</h3>
+                  <h3 className="inline-flex text-pretty rounded-2xl bg-white/12 px-3 py-1 text-[14px] font-semibold text-white">{group.title}</h3>
                 )}
                 <ul className={`grid gap-x-8 gap-y-3 ${group.title ? "mt-4" : ""} ${compact ? "sm:grid-cols-2 lg:grid-cols-1" : ""}`}>
                   {group.items.map((item) => (

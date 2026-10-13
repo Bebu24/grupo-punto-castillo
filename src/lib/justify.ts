@@ -86,7 +86,7 @@ export function justify(aspects: number[], o: JustifyOptions): Layout {
     let cost = penalty + 0.08 * (high / low - 1);
     if (o.target) {
       const total = sum * scale + gaps;
-      cost += Math.abs(total - o.target) / o.target + 0.3 * Math.abs(Math.log(scale));
+      cost += (3 * Math.abs(total - o.target)) / o.target + 0.3 * Math.abs(Math.log(scale));
     } else {
       cost += spread / rows.length;
     }
